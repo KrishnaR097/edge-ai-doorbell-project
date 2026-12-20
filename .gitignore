@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+run_23_final.json
+run_23_final_clean.json
+run_23_final_simd.json
+run_23_baseline.json
+run_23_baseline_retry.json
+run_23_test15*.json
+run_23_hub_test.json

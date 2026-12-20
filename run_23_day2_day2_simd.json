@@ -1,0 +1,141 @@
+{
+ "team": 23,
+ "day": 2,
+ "tag": "day2_simd",
+ "note": "",
+ "source": "board",
+ "valid": false,
+ "problems": [
+  "could not send to the board after 10.6 s: SerialTimeoutException: Write timeout",
+  "the board sent nothing for 30 s",
+  "no summary from the board (it reset, or the stream was cut)"
+ ],
+ "hub_problems": [],
+ "created": "2026-12-20T04:55:29",
+ "kit": "2026-12-02",
+ "scene": {
+  "file": "scene_23_day2.npz",
+  "sha256_12": "6593bcc9cb76"
+ },
+ "info": {
+  "word_model": "qat8",
+  "word_type": "int8",
+  "word_bits": 8,
+  "word_bytes": 43416,
+  "word_place": "sram",
+  "word_kernel": "simd",
+  "gesture_model": "qat8",
+  "gesture_type": "int8",
+  "gesture_bits": 8,
+  "gesture_bytes": 41048,
+  "gesture_place": "sram",
+  "gesture_kernel": "simd",
+  "espnn": "yes",
+  "cpu_mhz": 240,
+  "sram_free": 250892,
+  "sram_largest": 192500,
+  "psram_size": 8388608,
+  "psram_free": 8114448,
+  "word_hop": 10,
+  "word_thr": "0.800",
+  "word_need": 2,
+  "word_cool": "1.00",
+  "gest_hop": 10,
+  "gest_thr": "0.800",
+  "gest_need": 2,
+  "gest_cool": "2.00",
+  "awake": "6.00"
+ },
+ "settings": "SETTINGS word_hop=10 word_thr=0.800 word_need=2 word_cool=1.00 gest_hop=10 gest_thr=0.800 gest_need=2 gest_cool=2.00 awake=6.00",
+ "speed": 1.0,
+ "seconds": 300.0,
+ "events": [
+  {
+   "t": 3.0,
+   "kind": "gesture",
+   "label": "knock",
+   "conf": 0.972,
+   "model_us": 642,
+   "seq": 0,
+   "wall": 2.996
+  },
+  {
+   "t": 5.6,
+   "kind": "gesture",
+   "label": "circle",
+   "conf": 0.997,
+   "model_us": 647,
+   "seq": 1,
+   "wall": 5.595
+  },
+  {
+   "t": 7.6,
+   "kind": "gesture",
+   "label": "circle",
+   "conf": 0.996,
+   "model_us": 644,
+   "seq": 2,
+   "wall": 7.596
+  }
+ ],
+ "actions": [
+  {
+   "t": 3.0,
+   "action": "visitor",
+   "cause": "gesture:knock",
+   "seq": 0,
+   "wall": 2.998
+  },
+  {
+   "t": 5.6,
+   "action": "message",
+   "cause": "gesture:circle",
+   "seq": 1,
+   "wall": 5.596
+  }
+ ],
+ "hub_replies": [
+  {
+   "reply": "Someone is at the door. Battery: about 257 days left.",
+   "reply_source": "template",
+   "days_left": 256.8,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": false,
+   "notified": true,
+   "timings_ms": {
+    "battery": 46.2,
+    "reply": 0.0,
+    "total": 46.4
+   },
+   "round_trip_ms": 56.3,
+   "from_board_ms": 56.7,
+   "t": 3.0,
+   "action": "visitor"
+  },
+  {
+   "reply": "A visitor wants to leave a message. Battery: about 257 days left.",
+   "reply_source": "template",
+   "days_left": 256.8,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": false,
+   "notified": true,
+   "timings_ms": {
+    "battery": 8.8,
+    "reply": 0.0,
+    "total": 9.2
+   },
+   "round_trip_ms": 16.9,
+   "from_board_ms": 16.8,
+   "t": 5.6,
+   "action": "message"
+  }
+ ],
+ "summary": {},
+ "laptop": {
+  "bytes_sent": 360696,
+  "wall_s": 3795.89,
+  "late_max_s": 0.018,
+  "frames_dropped_from_board": 0,
+  "resyncs": 0
+ }
+}
