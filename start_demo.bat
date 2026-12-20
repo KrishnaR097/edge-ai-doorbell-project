@@ -1,11 +1,11 @@
 @echo off
-cd /d "%%~dp0"
+cd /d "%~dp0"
 echo [1/4] Starting Assignment 1 Battery API on 127.0.0.1:8001...
-start "A1 Battery API (8001)" cmd /k "cd /d ""%%~dp0assignment1"" && uvicorn app.main:app --host 127.0.0.1 --port 8001"
+start "A1 Battery API (8001)" cmd /k "cd /d ""%~dp0assignment1"" && uvicorn app.main:app --host 127.0.0.1 --port 8001"
 timeout /t 3 /nobreak >nul
 
 echo [2/4] Starting Home Hub on 127.0.0.1:8000...
-start "Doorbell Home Hub (8000)" cmd /k "cd /d ""%%~dp0"" && set A1_URL=http://127.0.0.1:8001 && set HUB_LM=none && uvicorn hub.app:app --host 127.0.0.1 --port 8000"
+start "Doorbell Home Hub (8000)" cmd /k "cd /d ""%~dp0"" && set A1_URL=http://127.0.0.1:8001 && set HUB_LM=none && uvicorn hub.app:app --host 127.0.0.1 --port 8000"
 timeout /t 3 /nobreak >nul
 
 echo [3/4] Setting ESP32-S3 to sram + simd on COM10...
